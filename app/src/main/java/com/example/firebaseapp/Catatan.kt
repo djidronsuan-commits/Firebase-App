@@ -1,11 +1,10 @@
 package com.example.firebaseapp
 
+//ruben
 data class Catatan(
-    // ini variable
+    // ini variabel
     val id: String = "",
     val judul: String = "",
     val uid: String = ""
-)
 
-// juan
-// juan
+)
